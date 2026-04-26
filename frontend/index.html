@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Biblioteca Personal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📚 Biblioteca Personal</h1>
+
+<h2>Agregar Libro</h2>
+<form id="formLibro">
+    <input type="text" id="titulo" placeholder="Título" required>
+    <input type="text" id="autor" placeholder="Autor" required>
+
+    <select id="estado">
+        <option value="Pendiente">Pendiente</option>
+        <option value="En progreso">En progreso</option>
+        <option value="Leído">Leído</option>
+    </select>
+
+    <input type="number" id="calificacion" placeholder="Calificación (1-5)" min="1" max="5">
+    <input type="text" id="comentario" placeholder="Comentario">
+
+    <button type="submit">Guardar</button>
+</form>
+
+<h2>Lista de Libros</h2>
+
+<input type="text" id="buscar" placeholder="Buscar por estado...">
+
+<p>Total de libros: <span id="total">0</span></p>
+
+<ul id="listaLibros"></ul>
+
+<script src="app.js"></script>
+</body>
+</html>
